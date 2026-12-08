@@ -5,10 +5,12 @@ import time
 import re
 
 
-# IN_FILE2 = os.path.join("2026","inputs","2026.1-01.sample.txt")
-IN_FILE1 = os.path.join("2026","inputs","2026.1-01.txt")
-IN_FILE2 = os.path.join("2026","inputs","2026.1-02.txt")
-IN_FILE3 = os.path.join("2026","inputs","2026.1-03.txt")
+QUEST = "1"
+
+# IN_FILE2 = os.path.join("2026","inputs",f"2026.{QUEST}-01.sample.txt")
+IN_FILE1 = os.path.join("2026","inputs",f"2026.{QUEST}-01.txt")
+IN_FILE2 = os.path.join("2026","inputs",f"2026.{QUEST}-02.txt")
+IN_FILE3 = os.path.join("2026","inputs",f"2026.{QUEST}-03.txt")
 
 
 def parse(IN_FILE):
