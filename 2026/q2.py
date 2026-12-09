@@ -1,4 +1,4 @@
-# EverybodyCodes - Lord of the Wings - Quest 1
+# EverybodyCodes - Lord of the Wings - Quest 2
 
 import os
 import time
